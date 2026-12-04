@@ -12,12 +12,12 @@ export default function Info() {
   return (
     <>
       {/* First section: white background */}
-      <section className="info__section--light container">
+      <section className="info__section--light ">
         <ul className="info__list">
           {InfoText.filter((info) => info.id === 1 || info.id === 2).map((info) => (
             <li key={info.id} className="info__item">
                {/* Image and decorative pattern */}
-         <div className="image__info--wrapper">
+         <div className="image__info--wrapper container">
           <img
             src={info.id === 1 ? patternfirst : patternlast}
             alt=""
@@ -41,8 +41,8 @@ export default function Info() {
               src={info.imageMobile}
               alt={info.alt}
               className="image__info"
-              width="327"
-              height="400"
+              // width="327"
+              // height="400"
               loading="lazy"
               decoding="async"
             />

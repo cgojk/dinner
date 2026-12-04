@@ -37,7 +37,11 @@ export default function Hero(){
     
    <div className="hero__content container">
    <img src={logo} alt="logo" className="hero__logo"/>
-   <h2 className="hero__title">Exquisite dining since 1989</h2>
+
+   <h2 className="hero__title">
+  <span>Exquisite dining</span>
+  <span>Since 1989</span>
+</h2>
       
     <p className="hero__text">Experience our seasonal menu in beautiful country surroundings.  Eat the freshest produce form the comfort of our farmhouse.</p>
      <Button
