@@ -1,9 +1,9 @@
 import React, { useRef, useEffect } from "react";
 import Button from "./Button";
 import { Link } from "react-router-dom";
-import imagemobile from "../images/homepage/hero-bg-mobile@2x.jpg";
-import imagetablet from "../images/homepage/hero-bg-tablet@2x.jpg";
-import imagedesktop from "../images/homepage/hero-bg-desktop@2x.jpg";
+// import imagemobile from "../images/homepage/hero-bg-mobile@2x.jpg";
+// import imagetablet from "../images/homepage/hero-bg-tablet@2x.jpg";
+// import imagedesktop from "../images/homepage/hero-bg-desktop@2x.jpg";
 import logo from "../images/logo.svg";
 
 
@@ -13,7 +13,7 @@ export default function Hero(){
  <section className="hero__section ">
    
       
-
+{/* 
             <div className="image__hero--container">
                 <picture>
                         <source
@@ -32,12 +32,12 @@ export default function Hero(){
                             className="image__hero"
                         />
                     </picture>
-            </div>
+            </div> */}
                     
-    
-   <div className="hero__content container">
-   <img src={logo} alt="logo" className="hero__logo"/>
-
+ 
+   <div className="hero__content ">
+  
+    <img src={logo} alt="logo" className="hero__logo"/>
    <h2 className="hero__title">
   <span>Exquisite dining</span>
   <span>Since 1989</span>

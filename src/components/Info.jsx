@@ -10,14 +10,15 @@ import patternlines from "../images/patterns/pattern-lines.svg";
 
 export default function Info() {
   return (
-    <>
+
+    <section className="info">
       {/* First section: white background */}
-      <section className="info__section--light ">
-        <ul className="info__list">
+      <section className="info__section--light container">
+        <ul className="info__list ">
           {InfoText.filter((info) => info.id === 1 || info.id === 2).map((info) => (
             <li key={info.id} className="info__item">
                {/* Image and decorative pattern */}
-         <div className="image__info--wrapper container">
+         <div className="image__info--wrapper ">
           <img
             src={info.id === 1 ? patternfirst : patternlast}
             alt=""
@@ -116,6 +117,7 @@ export default function Info() {
           ))}
         </ul>
       </section>
-    </>
+   
+    </section>
   );
 }
