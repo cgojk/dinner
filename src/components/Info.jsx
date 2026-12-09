@@ -2,7 +2,7 @@
 import React from "react";
 import InfoText from "../InfoText";
 import pattern from "../images/patterns/pattern-divide.svg";
-import patternfirst from "../images/patterns/pattern-curve-top-left.svg";
+import patternfirst from "../images/patterns/pattern-curve-top-right.svg";
 import patternlast from "../images/patterns/pattern-curve-bottom-right.svg"
 import patternlines from "../images/patterns/pattern-lines.svg";
 
@@ -16,7 +16,7 @@ export default function Info() {
       <section className="info__section--light container">
         <ul className="info__list ">
           {InfoText.filter((info) => info.id === 1 || info.id === 2).map((info) => (
-            <li key={info.id} className="info__item">
+      <li key={info.id} className="info__item">
                {/* Image and decorative pattern */}
          <div className="image__info--wrapper ">
           <img
@@ -81,9 +81,12 @@ export default function Info() {
 
 
       {/* Second section: black background */}
-      <section className="info__section--dark container">
+      <section className="info__section--dark ">
+        <div className="wrapper__info--text">
+        <div className="wrapper__title--text">
         <h1 className="title__dark--light">A few Highlights form our menu</h1>
         <p className="info__text"> We cater for all ittary requirements. but here's a glipse at some of our diner's favorites.  Our menu is revamped every season.</p>
+        </div>
         <ul className="info__list">
           {InfoText.filter((info) => [3, 4, 5].includes(info.id)).map((info) => (
             <li key={info.id} className="info__item">
@@ -116,6 +119,7 @@ export default function Info() {
             </li>
           ))}
         </ul>
+        </div>
       </section>
    
     </section>
