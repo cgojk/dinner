@@ -82,8 +82,9 @@ export default function Info() {
 
       {/* Second section: black background */}
       <section className="info__section--dark ">
-        <div className="wrapper__info--text">
+        <div className="wrapper__info--text container">
         <div className="wrapper__title--text">
+          <img src ={pattern}></img>
         <h1 className="title__dark--light">A few Highlights form our menu</h1>
         <p className="info__text"> We cater for all ittary requirements. but here's a glipse at some of our diner's favorites.  Our menu is revamped every season.</p>
         </div>

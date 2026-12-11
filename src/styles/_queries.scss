@@ -91,6 +91,7 @@ height: 62rem;
  
 
 .info__section--light {
+ 
        .info__list {
 
         
@@ -217,13 +218,16 @@ height: 62rem;
 
 } 
 
+// ========thrid section=====================
 
-.info__section--light_third {
+.info__section--light_third{
 
+.wrapper__third--container {
+display:grid;
 .image__info--wrapper {
   position: relative;
   isolation: isolate;
-display: flex;
+  display: flex;
       flex-direction: column;
       align-items: center;
       margin-top:var(--space-12);
@@ -248,7 +252,7 @@ display: flex;
 
  
 }
-
+}
  
  }
 
@@ -310,15 +314,12 @@ display: flex;
 
 
   .hero__content{
-  
+      // ==============================
 
-    // ==============================
-
-     grid-column: 1;
-    width: 100%;
-    max-width: 800px;
-
-   padding: var(--space-20) var(--space-1) var(--space-4) var(--space-16);
+  grid-column: 1;
+  width: 100%;
+  max-width: 800px;
+  padding: var(--space-20) var(--space-1) var(--space-4) var(--space-16);
 
   
     .hero__logo{
@@ -330,19 +331,19 @@ display: flex;
     .hero__title{
       max-inline-size: 100%;
       text-align:left;
-       margin-left: 0;
-        margin-right: 0;
-        text-align: left;
-        align-self: flex-start;
-        font:var(--font-1);
+      margin-left: 0;
+      margin-right: 0;
+      text-align: left;
+      align-self: flex-start;
+      font:var(--font-1);
     
     }
 
     .hero__text{
-      text-align: left;
-       max-inline-size: 60%;
-         align-self: start;
-  text-align: left;
+    text-align: left;
+    max-inline-size: 60%;
+    align-self: start;
+    text-align: left;
     }
     }
   }
@@ -369,7 +370,8 @@ display: flex;
   }
 
   .info__section--light{
-
+     position: relative;
+     z-index: 2;
 
     .info__list{
      .info__item:first-child{
@@ -379,16 +381,14 @@ display: flex;
         width: 100%;
         max-width: 500px;
         justify-self: start;
+       
       
-     
-
-
       .pattern--first{
-         max-width: none;
-            height: auto;
-            width: 150%;
-            top:100px;
-            left:-120ggfpx;
+      max-width: none;
+      height: auto;
+      width: 150%;
+      top:100px;
+      left:-120px;
       }
      }
     }
@@ -400,8 +400,11 @@ display: flex;
       .image__info--wrapper {
 
     
-        
+          position: relative;
+        z-index: 2;
+
     grid-area: image;
+    
     // transform:translateY(clamp(-20px, -12vw, -40px))
    
 
@@ -416,13 +419,7 @@ display: flex;
 
       .image__info{
          transform:translateY(clamp(60px, -12vw, -40px))
-       
-
-        
-
-
-
-        }
+               }
       }
       .info__content{
         grid-area:info;
@@ -436,11 +433,100 @@ display: flex;
   .wrapper__info--text{
       display:flex;
       padding: 4em;
-    gap: 2em;
+     gap: 2em;
+
+    .wrapper__title--text{
+      .title__dark--light,
+      .info__text{
+      
+      text-align:left;
+    }
+  }
+   
       
     }
 
+ .info__section--dark {
+  position: relative;
+  z-index: 1;
 
+
+
+}
+
+.info__section--light_third{
   
+
+
+.wrapper__third--container{
+    position:relative;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+   grid-template-rows:auto auto auto;
+ 
+
+  grid-template-areas:"image text"
+                      "image button"
+                      "image menu";
+                    
+
+      column-gap: 4rem;
+  .image__info--wrapper{
+    grid-area:image;
+  
+
+    .shape{
+      display:block;
+      position:absolute;
+      bottom:330px;
+      width:895px;
+      height:320px;
+      left:-250px;
+    }
+
+  }
+  .menu__list{
+    grid-area:menu;
+    display:flex;
+    flex-direction:column;
+    padding:0;
+    align-items:start;
+    font:var(--font-5);
+    gap:1em;
+    margin-bottom:5em;
+    .menu__item{
+      padding:0;
+    }
+
+  }
+  .info__content--light{
+    grid-area:text;
+    margin-top:8em;
+   align-items:start;
+    margin-left: 0;
+  margin-right: 0;
+  align-items: flex-start;
+
+   .info__text{
+  text-align:left;
+
+   }
+
+  }
+
+  .button__container{
+    grid-area:button;
+    display:flex;
+    align-self:start;
+    justify-self: start;
+ 
+  width: fit-content;
+  margin:0;
+  }
+
+}
+  
+}
+
 }
 

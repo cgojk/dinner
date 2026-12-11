@@ -3,6 +3,7 @@ import familygattering from "../images/homepage/family-gathering-desktop.jpg";
 import familygatteringtablet from "../images/homepage/family-gathering-tablet.jpg";
 import familygatteringmobile from "../images/homepage/family-gathering-mobile.jpg";
 import Button from "./Button";
+import shape from "../images/patterns/pattern-curve-top-right.svg";
 import patternlines from "../images/patterns/pattern-lines.svg";
 
 
@@ -10,8 +11,11 @@ export default function ThirdSection() {
   return (
     <>
       {/* First section: white background */}
-      <section className="info__section--light_third container">
+      <section className="info__section--light_third">
+       
+        <div className="wrapper__third--container container">
          <div className="image__info--wrapper">
+           <div className="shape"><img src={shape}/></div>
            
               <picture className="image__info">
                 <source
@@ -61,6 +65,7 @@ export default function ThirdSection() {
                >
                  Book a Table
         </Button>
+        </div>
     </section>
 
      
