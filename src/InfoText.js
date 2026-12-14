@@ -21,7 +21,7 @@ export default[
         id: 1,
         title: "Enjoyable Place",
         alt: "Enjoyable Place",
-        description: "Our relaxed surroudnigfffns make dining with us a great experience for everyone.  We can even arragne a tour of the famr before your meal.",
+        description: "Our relaxed surroudnings make dining with us a great experience for everyone.  We can even arragne a tour of the famr before your meal.",
         imageMobile: imagemobile1,
         imageTablet: imagetablet1,
         imageDesktop: imagedesktop1

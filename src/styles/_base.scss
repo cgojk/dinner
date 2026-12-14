@@ -226,7 +226,10 @@ align-items:center;
 
 
 
-/* Second section: black */
+/* =========================Second section: blackbackground====================== */
+// ==============================================================================
+
+
 .info__section--dark {
 
   background-color:var(--neutral-950);
@@ -276,29 +279,12 @@ align-items:center;
 }
 
 
-
     .image__info--container{
         padding:0 var(--space-5);
          position: relative;
         
 
-         
-
-          
-//  &::before {
-//   content: "";
-//   position: absolute;
-//  width: 80%;
-//   height: 100%;
-//   background-color: hsl(0, 2%, 41%);
-//   opacity: 0.6;
-//   bottom: -35px;
-//   left: 50%;
-//   z-index: 0;
-//   transform: translateX(-50%);
-//   filter: blur(25px);
-//   border-radius: 50%;
-//  }
+  
 
 .image__info{
      position: relative;
@@ -344,9 +330,9 @@ align-items:center;
    }
     
     .info__title{
-        font:var(--font-3);
-        letter-spacing: var(--font-3-letter-spacing);
-        margin-bottom: 1em;
+        font:var(--font-2);
+        letter-spacing: var(--font-2-letter-spacing);
+        // margin-bottom: 1em;
 
     }
     .info__text{
@@ -426,9 +412,7 @@ align-items:center;
 
   .wrapper__third--container{
 
-
-
-    display:flex;
+  display:flex;
   flex-direction: column;
   align-items: center;
   
@@ -494,15 +478,27 @@ align-items:center;
   padding: var(--space-4) 0;
 
   &::after {
+  //   content: "";
+  //   position: absolute;
+  //   left: 70px;
+  //   bottom: 5px;
+  //   width: 30%;
+  //   height: 2px;
+  //   background-color: var(--stone-500);
+  //  transform: translateX(-50%) scaleX(0);
+  //   transform-origin: left;
+  //   transition: transform 0.3s ease;
+
     content: "";
-    position: absolute;
-    left: 70px;
+  position: absolute;
+    left: 50%;
     bottom: 5px;
     width: 30%;
     height: 2px;
     background-color: var(--stone-500);
-   transform: translateX(-50%) scaleX(0);
-    transform-origin: left;
+
+    transform: translateX(-50%) scaleX(0);
+    transform-origin: center;
     transition: transform 0.3s ease;
   }
 

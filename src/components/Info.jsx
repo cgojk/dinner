@@ -67,7 +67,7 @@ export default function Info() {
     aria-hidden="true"
     className="pattern__icon"
   />
-          <h2 className="info__title">{info.title}</h2>
+          <h1 className="info__title">{info.title}</h1>
           <p className="info__text">{info.description}</p>
  </div>
 
