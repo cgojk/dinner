@@ -11,7 +11,7 @@ export default function Hero(){
     return (
        
  <section className="hero__section ">
-   
+      
       
 {/* 
             <div className="image__hero--container">

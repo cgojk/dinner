@@ -13,7 +13,7 @@ export default function Footer() {
     <>
       {/* First section: white background */}
       <section className="info__section--footer container">
-      
+      <div className="wrapper__image__text">
               <picture className="image__info">
                 <source
                   media="(min-width: 1024px)"
@@ -46,7 +46,7 @@ export default function Footer() {
                        >
                          Book a Table
                 </Button>
-     
+     </div>
            
               </div>
         
