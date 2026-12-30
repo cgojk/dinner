@@ -1,13 +1,19 @@
 import React from "react";
-import familygattering from "../images/homepage/family-gathering-desktop.jpg";
-import familygatteringtablet from "../images/homepage/family-gathering-tablet.jpg";
-import familygatteringmobile from "../images/homepage/family-gathering-mobile.jpg";
+import third from "../datathirdsection.js";
+import { useState } from "react";
+
 import Button from "./Button";
 import shape from "../images/patterns/pattern-curve-top-right.svg";
 import patternlines from "../images/patterns/pattern-lines.svg";
 
 
 export default function ThirdSection() {
+
+   const [activeEvent, setActiveEvent] = useState("family");
+
+    const selectedEvent = third.find(
+    (event) => event.id === activeEvent
+  );
   return (
     <>
       {/* First section: white background */}
@@ -20,16 +26,16 @@ export default function ThirdSection() {
               <picture className="image__info">
                 <source
                   media="(min-width: 1024px)"
-                  srcSet={familygattering}
+                  srcSet={selectedEvent.desktop}
                 />
 
                 <source
                   media="(min-width: 710px)"
-                  srcSet={familygatteringtablet}
+                  srcSet={selectedEvent.tablet}
                 />
 
                 <img
-                  src={familygatteringmobile}
+                  src={selectedEvent.mobile}
                   alt="Family Gathering"
                   className="image__info--light"
                 />
@@ -43,16 +49,25 @@ export default function ThirdSection() {
                </div>
            
               <ul className="menu__list">
-                <li className="menu__item">Family Gathering</li>
-                <li className="menu__item">Special Events</li>
-                <li className="menu__item">Social Events</li>
+                {third.map((event)=>(
+                              <li
+              key={event.id}
+              className={`menu__item ${
+                activeEvent === event.id ? "active" : ""
+              }`}
+              onClick={() => setActiveEvent(event.id)}
+            >
+              {event.title}
+            </li>
+                ))}
+                
               </ul>
 
               <div className="info__content--light">
              
-                <h2 className="info__title">Family Gathering</h2>
+                <h2 className="info__title">{selectedEvent.title}</h2>
 
-                <p className="info__text">We love for entire families. So please bring everyone along for a special meal with your loved ones. We'll provide a memorable experience for all.</p>
+                <p className="info__text"> {selectedEvent.description}</p>
               </div>
          
    

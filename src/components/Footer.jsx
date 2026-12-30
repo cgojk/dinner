@@ -12,7 +12,7 @@ export default function Footer() {
   return (
     <>
       {/* First section: white background */}
-      <section className="info__section--footer container">
+      <section className="info__section--footer">
       <div className="wrapper__image__text">
               <picture className="image__info">
                 <source
@@ -35,9 +35,10 @@ export default function Footer() {
 
               <div className="info__content">
               
-
-                <h2 className="info__title">Ready to make a </h2>
-                  <h2 className="info__title">reservation?</h2>
+                 <div className="title">
+                   <h2 className="info__title">Ready to make a </h2>
+                   <h2 className="info__title">reservation?</h2>
+                  </div>
  <Button
                          to="/booking"
                         
@@ -56,8 +57,9 @@ export default function Footer() {
         </div>
       
         <div className="address__section">
-          <p>Morthwaite, Sedbergh Cumbria </p>
-          <p>+44 123 4567 890</p>
+          <p>Morthwaite, Sedbergh</p>
+          <p>Cumbria</p>
+          <p>+00 44 123 4567</p>
         </div>
         <div className="open__section">
         
