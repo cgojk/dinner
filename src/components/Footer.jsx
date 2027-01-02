@@ -16,12 +16,12 @@ export default function Footer() {
       <div className="wrapper__image__text">
               <picture className="image__info">
                 <source
-                  media="(min-width: 1024px)"
+                  media="(min-width: 1200px)"
                   srcSet={readydesktop}
                 />
 
                 <source
-                  media="(min-width: 710px)"
+                  media="(min-width: 730px)"
                   srcSet={readytablet}
                 />
 
